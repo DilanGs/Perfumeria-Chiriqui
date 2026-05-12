@@ -1,0 +1,1648 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfumería Chiriquí – Perfumes Originales & Árabes | Duty Free Panamá</title>
+  <meta name="description" content="Perfumería Chiriquí – Especialistas en perfumes originales y árabes premium en la Frontera de Panamá. Compras Duty Free con los mejores precios del mercado.">
+  <meta name="keywords" content="perfumería, perfumes originales, perfumes árabes, duty free, Panamá, Chiriquí, Lattafa, Dior, Chanel, Creed, Baccarat Rouge">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    /* ── VARIABLES ────────────────────────────────────── */
+    :root {
+      --white:       #FFFFFF;
+      --off-white:   #F7F6F1;
+      --g-deep:      #1B4332;
+      --g-mid:       #2D6A4F;
+      --g-light:     #52B788;
+      --g-pale:      #EAF5ED;
+      --black:       #0A0A0A;
+      --gray:        #6B7280;
+      --gray-lt:     #E5E7EB;
+      --gold:        #C9A84C;
+      --gold-lt:     #EDD888;
+      --wa:          #25D366;
+      --sh-sm:       0 2px 8px rgba(0,0,0,.07);
+      --sh-md:       0 8px 28px rgba(0,0,0,.11);
+      --sh-lg:       0 24px 56px rgba(0,0,0,.15);
+      --r:           18px;
+      --r-sm:        10px;
+      --ease:        all .3s cubic-bezier(.4,0,.2,1);
+      --fh:          'Playfair Display', Georgia, serif;
+      --fb:          'Raleway', sans-serif;
+    }
+
+    /* ── RESET ────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body { font-family: var(--fb); background: var(--white); color: var(--black); line-height: 1.6; overflow-x: hidden; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: var(--off-white); }
+    ::-webkit-scrollbar-thumb { background: var(--g-mid); border-radius: 3px; }
+
+    /* ── UTILITIES ────────────────────────────────────── */
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 1.5rem; }
+    .s-badge {
+      display: inline-block;
+      background: var(--g-pale);
+      color: var(--g-deep);
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      padding: .35rem 1rem;
+      border-radius: 100px;
+      margin-bottom: 1rem;
+    }
+    .s-title {
+      font-family: var(--fh);
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: .9rem;
+    }
+    .s-title em { color: var(--g-mid); font-style: italic; }
+    .s-sub { font-size: 1.02rem; color: var(--gray); max-width: 580px; line-height: 1.75; }
+
+    /* ── BUTTONS ──────────────────────────────────────── */
+    .btn {
+      display: inline-flex; align-items: center; gap: .5rem;
+      padding: .78rem 1.8rem;
+      border-radius: 100px;
+      font-family: var(--fb);
+      font-size: .88rem;
+      font-weight: 600;
+      letter-spacing: .03em;
+      transition: var(--ease);
+      cursor: pointer; border: none;
+    }
+    .btn-primary { background: var(--g-deep); color: var(--white); box-shadow: 0 4px 16px rgba(27,67,50,.28); }
+    .btn-primary:hover { background: var(--g-mid); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(27,67,50,.38); }
+    .btn-outline { background: transparent; color: var(--g-deep); border: 2px solid var(--g-deep); }
+    .btn-outline:hover { background: var(--g-deep); color: var(--white); transform: translateY(-2px); }
+    .btn-white { background: var(--white); color: var(--g-deep); }
+    .btn-white:hover { background: var(--g-pale); transform: translateY(-2px); }
+    .btn-wa { background: var(--wa); color: var(--white); box-shadow: 0 4px 16px rgba(37,211,102,.28); }
+    .btn-wa:hover { background: #1ead57; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(37,211,102,.4); }
+    .btn-gold { background: linear-gradient(135deg, var(--gold), var(--gold-lt)); color: var(--black); font-weight: 700; }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,.38); }
+    .btn-sm { padding: .55rem 1.1rem; font-size: .8rem; }
+
+    /* ── FLOATING WA ──────────────────────────────────── */
+    .wa-float {
+      position: fixed; bottom: 2rem; right: 2rem;
+      width: 58px; height: 58px;
+      background: var(--wa); color: #fff;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.7rem;
+      box-shadow: 0 6px 20px rgba(37,211,102,.42);
+      z-index: 990;
+      transition: var(--ease);
+      animation: pulseWa 2.2s infinite;
+    }
+    .wa-float:hover { transform: scale(1.12); }
+    @keyframes pulseWa {
+      0%,100% { box-shadow: 0 6px 20px rgba(37,211,102,.42); }
+      50%      { box-shadow: 0 6px 36px rgba(37,211,102,.68); }
+    }
+
+    /* ── CART FLOAT ───────────────────────────────────── */
+    .cart-float {
+      position: fixed; bottom: 2rem; left: 2rem;
+      background: var(--g-deep); color: #fff;
+      padding: .82rem 1.4rem;
+      border-radius: 100px;
+      display: flex; align-items: center; gap: .55rem;
+      font-size: .88rem; font-weight: 600;
+      box-shadow: var(--sh-lg);
+      z-index: 990; cursor: pointer; transition: var(--ease);
+      border: none;
+    }
+    .cart-float:hover { background: var(--g-mid); transform: translateY(-2px); }
+    .cart-float .cnt {
+      background: var(--gold); color: var(--black);
+      width: 22px; height: 22px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: .72rem; font-weight: 800;
+    }
+
+    /* ── HEADER ───────────────────────────────────────── */
+    header {
+      position: fixed; top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,.94);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--gray-lt);
+      transition: var(--ease);
+    }
+    header.scrolled { box-shadow: var(--sh-md); }
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: .9rem 1.5rem;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .logo { display: flex; align-items: center; gap: .75rem; }
+    .logo-icon {
+      width: 44px; height: 44px;
+      background: var(--g-deep); border-radius: 11px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold); font-size: 1.2rem;
+    }
+    .logo-name { font-family: var(--fh); font-size: 1.18rem; font-weight: 700; color: var(--g-deep); line-height: 1; }
+    .logo-tag { font-size: .62rem; letter-spacing: .13em; text-transform: uppercase; color: var(--gray); font-weight: 600; }
+
+    .nav-links { display: flex; align-items: center; gap: 1.8rem; }
+    .nav-links a {
+      font-size: .83rem; font-weight: 500; color: var(--gray);
+      transition: var(--ease); letter-spacing: .02em;
+      position: relative;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: -4px; left: 0;
+      width: 0; height: 2px; background: var(--g-mid); transition: var(--ease);
+    }
+    .nav-links a:hover { color: var(--g-deep); }
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-actions { display: flex; align-items: center; gap: .9rem; }
+    .nav-wa-link { display: flex; align-items: center; gap: .4rem; color: var(--wa); font-size: .83rem; font-weight: 600; transition: var(--ease); }
+    .nav-wa-link:hover { opacity: .78; }
+
+    .ham { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .ham span { display: block; width: 24px; height: 2px; background: var(--g-deep); border-radius: 2px; transition: var(--ease); }
+    .ham.open span:nth-child(1) { transform: rotate(45deg) translate(5px,5px); }
+    .ham.open span:nth-child(2) { opacity: 0; }
+    .ham.open span:nth-child(3) { transform: rotate(-45deg) translate(5px,-5px); }
+
+    .mob-menu {
+      display: none; position: fixed; top: 71px; left: 0; right: 0;
+      background: var(--white); border-bottom: 1px solid var(--gray-lt);
+      padding: 1.5rem; z-index: 999; box-shadow: var(--sh-md);
+      flex-direction: column; gap: .85rem;
+    }
+    .mob-menu.open { display: flex; }
+    .mob-menu a { font-size: .98rem; font-weight: 500; color: var(--gray); padding: .45rem 0; border-bottom: 1px solid var(--gray-lt); transition: var(--ease); }
+    .mob-menu a:hover { color: var(--g-deep); }
+    .mob-menu .btn { width: 100%; justify-content: center; margin-top: .25rem; }
+
+    /* ── HERO ─────────────────────────────────────────── */
+    #inicio {
+      min-height: 100vh;
+      display: flex; align-items: center;
+      position: relative; overflow: hidden;
+      padding-top: 71px;
+      background: linear-gradient(135deg, var(--off-white) 0%, var(--g-pale) 100%);
+    }
+    .hero-bg {
+      position: absolute; inset: 0; pointer-events: none;
+      background:
+        radial-gradient(circle at 15% 60%, rgba(82,183,136,.1) 0%, transparent 55%),
+        radial-gradient(circle at 85% 15%, rgba(27,67,50,.07) 0%, transparent 50%);
+    }
+    .hero-ring {
+      position: absolute; right: -80px; top: 8%;
+      width: 520px; height: 520px;
+      border: 1px solid rgba(45,106,79,.1); border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-ring::before {
+      content: ''; position: absolute;
+      width: 360px; height: 360px;
+      border: 1px solid rgba(45,106,79,.07); border-radius: 50%;
+      top: 80px; left: 80px;
+    }
+
+    .hero-inner {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 3.5rem; align-items: center;
+      position: relative; z-index: 1;
+      padding: 3rem 0;
+    }
+    .hero-text { animation: fromLeft .85s ease both; }
+    .hero-pill {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: var(--g-deep); color: var(--gold-lt);
+      font-size: .68rem; font-weight: 700;
+      letter-spacing: .16em; text-transform: uppercase;
+      padding: .38rem 1rem; border-radius: 100px; margin-bottom: 1.4rem;
+    }
+    .hero-pill i { font-size: .75rem; }
+    h1.hero-title {
+      font-family: var(--fh);
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      line-height: 1.1; margin-bottom: 1rem;
+    }
+    h1.hero-title em { color: var(--g-mid); font-style: italic; }
+    .hero-promo {
+      background: var(--g-pale);
+      border-left: 4px solid var(--g-mid);
+      border-radius: 0 var(--r-sm) var(--r-sm) 0;
+      padding: .85rem 1.2rem;
+      font-size: 1.02rem; font-weight: 600; color: var(--g-deep);
+      margin-bottom: 1.25rem;
+    }
+    .hero-desc { color: var(--gray); font-size: .98rem; line-height: 1.8; margin-bottom: 2rem; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: .75rem; margin-bottom: 2.5rem; }
+    .hero-stats { display: flex; gap: 2rem; }
+    .stat-num { font-family: var(--fh); font-size: 1.8rem; font-weight: 700; color: var(--g-deep); line-height: 1; }
+    .stat-lbl { font-size: .7rem; color: var(--gray); text-transform: uppercase; letter-spacing: .08em; }
+
+    .hero-visual { animation: fromRight .85s ease .15s both; }
+    .hero-frame { position: relative; max-width: 460px; width: 100%; }
+    .hero-img {
+      width: 100%; height: 500px;
+      object-fit: cover; border-radius: 24px;
+      box-shadow: var(--sh-lg);
+    }
+    .hero-badge-card {
+      position: absolute; bottom: -18px; left: -18px;
+      background: var(--white); border-radius: var(--r); padding: 1rem 1.25rem;
+      box-shadow: var(--sh-md); display: flex; align-items: center; gap: .8rem;
+    }
+    .hbc-icon {
+      width: 46px; height: 46px; border-radius: 11px;
+      background: var(--g-pale); color: var(--g-deep);
+      display: flex; align-items: center; justify-content: center; font-size: 1.4rem; flex-shrink: 0;
+    }
+    .hbc-info strong { display: block; font-size: .9rem; color: var(--black); }
+    .hbc-info span { font-size: .72rem; color: var(--gray); }
+    .hero-sticker {
+      position: absolute; top: 18px; right: -14px;
+      background: var(--gold); color: var(--black);
+      font-size: .72rem; font-weight: 800; letter-spacing: .05em;
+      padding: .38rem .9rem; border-radius: 100px;
+      box-shadow: var(--sh-sm);
+    }
+
+    /* ── STRIP ────────────────────────────────────────── */
+    .strip { background: var(--g-deep); padding: .9rem 0; overflow: hidden; }
+    .strip-inner { display: flex; gap: 2.5rem; align-items: center; justify-content: center; flex-wrap: wrap; }
+    .strip-item { display: flex; align-items: center; gap: .45rem; font-size: .82rem; font-weight: 500; color: rgba(255,255,255,.9); white-space: nowrap; }
+    .strip-item i { color: var(--gold); font-size: .85rem; }
+
+    /* ── ABOUT ────────────────────────────────────────── */
+    #nosotros { padding: 6rem 0; background: var(--white); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .about-img-wrap { position: relative; }
+    .about-img {
+      width: 100%; height: 500px; object-fit: cover;
+      border-radius: 24px; box-shadow: var(--sh-lg);
+    }
+    .about-accent {
+      position: absolute; top: -22px; left: -22px;
+      width: 180px; height: 180px; background: var(--g-pale);
+      border-radius: 22px; z-index: -1;
+    }
+    .about-chip {
+      position: absolute; bottom: 24px; right: 24px;
+      background: var(--white); border-radius: var(--r-sm);
+      padding: 1rem 1.25rem; box-shadow: var(--sh-md); text-align: center;
+    }
+    .ac-num { font-family: var(--fh); font-size: 2.1rem; font-weight: 700; color: var(--g-deep); line-height: 1; }
+    .ac-lbl { font-size: .68rem; text-transform: uppercase; letter-spacing: .07em; color: var(--gray); }
+    .about-text p { color: var(--gray); font-size: .98rem; line-height: 1.8; margin-bottom: 1rem; }
+    .about-feats {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: .9rem; margin-top: 1.75rem;
+    }
+    .af {
+      display: flex; align-items: flex-start; gap: .75rem;
+      padding: 1rem; background: var(--off-white);
+      border-radius: var(--r-sm); transition: var(--ease);
+    }
+    .af:hover { background: var(--g-pale); transform: translateY(-2px); }
+    .af-icon {
+      width: 38px; height: 38px; min-width: 38px;
+      background: var(--g-deep); color: var(--gold);
+      border-radius: 8px; display: flex; align-items: center;
+      justify-content: center; font-size: .95rem;
+    }
+    .af-info strong { display: block; font-size: .84rem; color: var(--black); margin-bottom: .12rem; }
+    .af-info span { font-size: .74rem; color: var(--gray); }
+
+    /* ── CATALOG ──────────────────────────────────────── */
+    #catalogo { padding: 6rem 0; background: var(--off-white); }
+    .catalog-head { text-align: center; margin-bottom: 2.5rem; }
+    .catalog-head .s-sub { margin: 0 auto; }
+    .filters {
+      display: flex; gap: .5rem; justify-content: center;
+      flex-wrap: wrap; margin-bottom: 2.5rem;
+    }
+    .fbtn {
+      padding: .48rem 1.2rem; border-radius: 100px;
+      font-size: .8rem; font-weight: 600; cursor: pointer;
+      transition: var(--ease);
+      background: var(--white); color: var(--gray);
+      border: 1.5px solid var(--gray-lt); font-family: var(--fb);
+    }
+    .fbtn:hover, .fbtn.on { background: var(--g-deep); color: var(--white); border-color: var(--g-deep); }
+
+    .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px,1fr)); gap: 1.4rem; }
+    .pcard {
+      background: var(--white); border-radius: var(--r);
+      overflow: hidden; box-shadow: var(--sh-sm);
+      transition: var(--ease); position: relative;
+    }
+    .pcard:hover { transform: translateY(-6px); box-shadow: var(--sh-lg); }
+    .pbadge {
+      position: absolute; top: 12px; left: 12px; z-index: 2;
+      background: var(--g-deep); color: var(--gold-lt);
+      font-size: .62rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+      padding: .22rem .7rem; border-radius: 100px;
+    }
+    .pbadge.arab { background: #7B3F00; color: #f8d899; }
+    .pimg {
+      height: 215px; overflow: hidden;
+      background: linear-gradient(135deg,#ede8e0,#d8d4cc);
+      position: relative;
+    }
+    .pimg img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .pcard:hover .pimg img { transform: scale(1.06); }
+    .pimg-ov {
+      position: absolute; inset: 0;
+      background: rgba(27,67,50,.62);
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0; transition: var(--ease);
+    }
+    .pcard:hover .pimg-ov { opacity: 1; }
+    .pinfo { padding: 1.2rem; }
+    .p-brand { font-size: .68rem; text-transform: uppercase; letter-spacing: .1em; color: var(--gray); font-weight: 700; margin-bottom: .2rem; }
+    .p-name { font-family: var(--fh); font-size: 1.05rem; color: var(--black); line-height: 1.3; margin-bottom: .5rem; }
+    .p-tags { display: flex; gap: .35rem; flex-wrap: wrap; margin-bottom: .8rem; }
+    .ptag { font-size: .62rem; padding: .15rem .6rem; border-radius: 100px; background: var(--g-pale); color: var(--g-deep); font-weight: 700; }
+    .p-foot { display: flex; align-items: center; justify-content: space-between; }
+    .p-price { font-family: var(--fh); font-size: 1.38rem; font-weight: 700; color: var(--g-deep); }
+    .p-price sup { font-size: .65rem; font-family: var(--fb); font-weight: 600; }
+    .add-btn {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: var(--g-deep); color: var(--white);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; cursor: pointer; transition: var(--ease); border: none;
+    }
+    .add-btn:hover { background: var(--g-mid); transform: scale(1.1); }
+    .add-btn.added { background: var(--gold); color: var(--black); }
+
+    /* ── CART SIDEBAR ─────────────────────────────────── */
+    .ov {
+      position: fixed; inset: 0;
+      background: rgba(0,0,0,.52);
+      z-index: 1100;
+      opacity: 0; pointer-events: none;
+      transition: opacity .3s;
+      backdrop-filter: blur(4px);
+    }
+    .ov.open { opacity: 1; pointer-events: all; }
+    .cart-panel {
+      position: fixed; top: 0; right: -430px;
+      width: 420px; max-width: 100vw;
+      height: 100%; background: var(--white);
+      z-index: 1101;
+      display: flex; flex-direction: column;
+      transition: right .36s cubic-bezier(.4,0,.2,1);
+      box-shadow: -8px 0 36px rgba(0,0,0,.14);
+    }
+    .cart-panel.open { right: 0; }
+    .cp-head {
+      padding: 1.4rem 1.5rem;
+      border-bottom: 1px solid var(--gray-lt);
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .cp-head h3 { font-family: var(--fh); font-size: 1.25rem; }
+    .cp-close {
+      width: 34px; height: 34px; border-radius: 50%;
+      background: var(--off-white); cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      font-size: .9rem; color: var(--gray); border: none; transition: var(--ease);
+    }
+    .cp-close:hover { background: var(--gray-lt); }
+    .cp-body { flex: 1; overflow-y: auto; padding: 1rem 1.5rem; }
+    .cart-empty-state { text-align: center; padding: 3rem 1rem; color: var(--gray); }
+    .cart-empty-state i { font-size: 3rem; margin-bottom: 1rem; color: var(--gray-lt); display: block; }
+    .cart-empty-state p { font-size: .92rem; }
+    .ci {
+      display: flex; gap: .9rem; padding: 1rem 0;
+      border-bottom: 1px solid var(--gray-lt); align-items: center;
+    }
+    .ci-img { width: 62px; height: 62px; border-radius: 10px; object-fit: cover; background: var(--off-white); flex-shrink: 0; }
+    .ci-info { flex: 1; min-width: 0; }
+    .ci-name { font-size: .88rem; font-weight: 600; color: var(--black); }
+    .ci-brand { font-size: .72rem; color: var(--gray); }
+    .ci-price { font-family: var(--fh); font-size: .98rem; color: var(--g-deep); font-weight: 700; }
+    .ci-controls { display: flex; align-items: center; gap: .45rem; margin-top: .45rem; }
+    .qb {
+      width: 26px; height: 26px; border-radius: 50%;
+      background: var(--off-white); border: 1px solid var(--gray-lt);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; font-size: .78rem; transition: var(--ease);
+    }
+    .qb:hover { background: var(--g-pale); }
+    .qn { font-size: .88rem; font-weight: 700; min-width: 18px; text-align: center; }
+    .ci-del { margin-left: auto; color: #ef4444; cursor: pointer; font-size: .82rem; background: none; border: none; transition: var(--ease); }
+    .ci-del:hover { color: #b91c1c; }
+    .cp-foot {
+      padding: 1.4rem 1.5rem;
+      border-top: 1px solid var(--gray-lt);
+      background: var(--off-white);
+    }
+    .cart-total-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: .9rem; }
+    .ct-lbl { font-size: .88rem; color: var(--gray); }
+    .ct-amt { font-family: var(--fh); font-size: 1.5rem; font-weight: 700; color: var(--g-deep); }
+    .cp-btns { display: flex; flex-direction: column; gap: .65rem; }
+    .cp-btns .btn { width: 100%; justify-content: center; }
+
+    /* ── ORDER MODAL ──────────────────────────────────── */
+    .mod-ov {
+      position: fixed; inset: 0;
+      background: rgba(0,0,0,.6);
+      z-index: 1200;
+      display: none; align-items: center; justify-content: center;
+      padding: 1rem;
+      backdrop-filter: blur(8px);
+    }
+    .mod-ov.open { display: flex; }
+    .modal {
+      background: var(--white); border-radius: 24px;
+      padding: 2rem; width: 100%; max-width: 500px;
+      max-height: 90vh; overflow-y: auto;
+      box-shadow: var(--sh-lg); animation: modalIn .3s ease;
+    }
+    @keyframes modalIn { from { opacity:0; transform: scale(.9) translateY(20px); } to { opacity:1; transform: scale(1) translateY(0); } }
+    .mod-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
+    .mod-head h3 { font-family: var(--fh); font-size: 1.4rem; }
+    .form { display: flex; flex-direction: column; gap: .9rem; }
+    .fg { display: flex; flex-direction: column; gap: .38rem; }
+    .fg label { font-size: .72rem; font-weight: 700; color: var(--gray); text-transform: uppercase; letter-spacing: .06em; }
+    .fg input, .fg textarea, .fg select {
+      padding: .72rem 1rem; border: 1.5px solid var(--gray-lt);
+      border-radius: 10px; font-family: var(--fb); font-size: .9rem;
+      color: var(--black); background: var(--white); transition: var(--ease); outline: none;
+    }
+    .fg input:focus, .fg textarea:focus, .fg select:focus { border-color: var(--g-mid); box-shadow: 0 0 0 3px rgba(45,106,79,.1); }
+    .fg textarea { resize: vertical; min-height: 80px; }
+    .frow { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+    .order-summary {
+      background: var(--g-pale); border-radius: var(--r-sm);
+      padding: 1rem; margin: .5rem 0;
+    }
+    .order-summary h4 { font-family: var(--fh); font-size: .95rem; margin-bottom: .6rem; color: var(--g-deep); }
+    .os-item { display: flex; justify-content: space-between; font-size: .82rem; color: var(--gray); margin-bottom: .25rem; }
+    .os-total { display: flex; justify-content: space-between; font-size: .95rem; font-weight: 700; color: var(--g-deep); margin-top: .5rem; border-top: 1px solid rgba(27,67,50,.15); padding-top: .5rem; }
+
+    /* ── BENEFITS ─────────────────────────────────────── */
+    #beneficios { padding: 6rem 0; background: var(--white); }
+    .ben-head { text-align: center; margin-bottom: 3rem; }
+    .bens { display: grid; grid-template-columns: repeat(auto-fill, minmax(278px,1fr)); gap: 1.4rem; }
+    .bcard {
+      padding: 1.9rem; border-radius: var(--r);
+      background: var(--off-white); transition: var(--ease);
+      position: relative; overflow: hidden;
+    }
+    .bcard::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--g-deep), var(--g-light));
+      opacity: 0; transition: var(--ease);
+    }
+    .bcard:hover { background: var(--g-pale); transform: translateY(-5px); box-shadow: var(--sh-md); }
+    .bcard:hover::before { opacity: 1; }
+    .bcard-icon {
+      width: 54px; height: 54px; border-radius: 14px;
+      background: var(--g-deep); color: var(--gold);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.35rem; margin-bottom: 1.2rem;
+    }
+    .bcard-title { font-family: var(--fh); font-size: 1.08rem; margin-bottom: .45rem; }
+    .bcard-desc { font-size: .86rem; color: var(--gray); line-height: 1.7; }
+
+    /* ── REVIEWS ──────────────────────────────────────── */
+    #resenas { padding: 6rem 0; background: var(--g-deep); }
+    #resenas .s-badge { background: rgba(255,255,255,.1); color: var(--gold-lt); }
+    #resenas .s-title { color: var(--white); }
+    #resenas .s-sub { color: rgba(255,255,255,.7); }
+    .rev-head { text-align: center; margin-bottom: 3rem; }
+    .revs { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px,1fr)); gap: 1.4rem; }
+    .rcard {
+      background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--r); padding: 1.75rem;
+      backdrop-filter: blur(10px); transition: var(--ease);
+    }
+    .rcard:hover { background: rgba(255,255,255,.13); transform: translateY(-5px); }
+    .rev-stars { color: var(--gold); font-size: .82rem; letter-spacing: .05em; margin-bottom: .9rem; }
+    .rev-text {
+      font-size: .88rem; color: rgba(255,255,255,.9);
+      line-height: 1.75; margin-bottom: 1.2rem; font-style: italic;
+    }
+    .rev-text::before { content: '\201C'; font-family: var(--fh); font-size: 2.5rem; color: var(--gold); line-height: 0; vertical-align: -0.6rem; margin-right: .2rem; }
+    .reviewer { display: flex; align-items: center; gap: .7rem; }
+    .rev-av {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--g-light), var(--g-mid));
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--fh); font-size: 1rem; font-weight: 700; color: var(--white);
+      flex-shrink: 0;
+    }
+    .rev-name { font-weight: 600; font-size: .88rem; color: var(--white); }
+    .rev-loc { font-size: .72rem; color: rgba(255,255,255,.58); }
+
+    /* ── HOURS ────────────────────────────────────────── */
+    #horarios { padding: 6rem 0; background: var(--off-white); }
+    .hrs-head { text-align: center; margin-bottom: 3rem; }
+    .hrs { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px,1fr)); gap: 1.3rem; }
+    .hcard {
+      background: var(--white); border-radius: var(--r);
+      padding: 1.7rem; display: flex; align-items: center; gap: 1.2rem;
+      box-shadow: var(--sh-sm); transition: var(--ease);
+    }
+    .hcard:hover { transform: translateY(-4px); box-shadow: var(--sh-md); }
+    .hcard-icon {
+      width: 52px; height: 52px; min-width: 52px;
+      border-radius: 14px; background: var(--g-deep); color: var(--gold);
+      display: flex; align-items: center; justify-content: center; font-size: 1.3rem;
+    }
+    .h-day { font-size: .72rem; text-transform: uppercase; letter-spacing: .09em; color: var(--gray); font-weight: 700; }
+    .h-time { font-family: var(--fh); font-size: 1.15rem; color: var(--black); margin-top: .18rem; }
+    .h-badge {
+      margin-left: auto; font-size: .65rem; font-weight: 800;
+      padding: .22rem .65rem; border-radius: 100px;
+      background: var(--g-pale); color: var(--g-deep);
+    }
+
+    /* ── CONTACT ──────────────────────────────────────── */
+    #contacto { padding: 6rem 0; background: var(--white); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 4rem; align-items: start; }
+    .cnt-items { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+    .citem {
+      display: flex; gap: .9rem; padding: 1.2rem;
+      border-radius: var(--r-sm); background: var(--off-white);
+      transition: var(--ease); align-items: center;
+    }
+    .citem:hover { background: var(--g-pale); transform: translateX(4px); }
+    .citem-icon {
+      width: 46px; height: 46px; border-radius: 12px;
+      background: var(--g-deep); color: var(--gold);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem; flex-shrink: 0;
+    }
+    .citem-lbl { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--gray); font-weight: 700; }
+    .citem-val { font-size: .98rem; font-weight: 600; color: var(--black); margin-top: .12rem; }
+    .cnt-form { background: var(--off-white); border-radius: 24px; padding: 2.25rem; }
+    .cnt-form h3 { font-family: var(--fh); font-size: 1.5rem; margin-bottom: 1.5rem; }
+
+    /* ── FOOTER ───────────────────────────────────────── */
+    footer { background: var(--black); color: rgba(255,255,255,.8); padding: 4.5rem 0 2rem; }
+    .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+    .f-logo-name { font-family: var(--fh); font-size: 1.3rem; font-weight: 700; color: var(--white); line-height: 1; }
+    .f-logo-tag { font-size: .6rem; letter-spacing: .13em; text-transform: uppercase; color: rgba(255,255,255,.4); }
+    .f-desc { font-size: .84rem; line-height: 1.75; color: rgba(255,255,255,.55); margin: 1rem 0 1.5rem; }
+    .f-socials { display: flex; gap: .65rem; }
+    .soc {
+      width: 38px; height: 38px; border-radius: 10px;
+      background: rgba(255,255,255,.08); color: rgba(255,255,255,.7);
+      display: flex; align-items: center; justify-content: center;
+      font-size: .88rem; transition: var(--ease);
+    }
+    .soc:hover { background: var(--g-mid); color: var(--white); transform: translateY(-2px); }
+    .f-col h4 { font-family: var(--fh); font-size: .98rem; color: var(--white); margin-bottom: 1.2rem; }
+    .f-links { display: flex; flex-direction: column; gap: .55rem; }
+    .f-links a { font-size: .83rem; color: rgba(255,255,255,.55); transition: var(--ease); }
+    .f-links a:hover { color: var(--g-light); }
+    .footer-bot {
+      border-top: 1px solid rgba(255,255,255,.08);
+      padding-top: 1.5rem;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1rem;
+    }
+    .footer-bot span { font-size: .78rem; color: rgba(255,255,255,.35); }
+
+    /* ── ANIMATIONS ───────────────────────────────────── */
+    @keyframes fromLeft { from { opacity:0; transform: translateX(-32px); } to { opacity:1; transform: translateX(0); } }
+    @keyframes fromRight { from { opacity:0; transform: translateX(32px); } to { opacity:1; transform: translateX(0); } }
+    .reveal { opacity:0; transform: translateY(28px); transition: opacity .65s ease, transform .65s ease; }
+    .reveal.vis { opacity:1; transform: translateY(0); }
+    .reveal-d1 { transition-delay: .1s; }
+    .reveal-d2 { transition-delay: .2s; }
+    .reveal-d3 { transition-delay: .3s; }
+
+    /* ── TOAST ────────────────────────────────────────── */
+    .toast {
+      position: fixed; bottom: 110px; left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--g-deep); color: var(--white);
+      padding: .72rem 1.5rem; border-radius: 100px;
+      font-size: .86rem; font-weight: 600;
+      z-index: 2000; opacity: 0; transition: all .3s;
+      pointer-events: none; white-space: nowrap;
+      box-shadow: var(--sh-md);
+    }
+    .toast.show { opacity:1; transform: translateX(-50%) translateY(0); }
+
+    /* ── SUCCESS STATE ────────────────────────────────── */
+    .success-msg {
+      background: var(--g-pale); border: 1.5px solid var(--g-light);
+      border-radius: var(--r-sm); padding: 1rem 1.25rem;
+      text-align: center; color: var(--g-deep); font-weight: 600;
+      display: none;
+    }
+    .success-msg.show { display: block; }
+
+    /* ── RESPONSIVE ───────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .ham { display: flex; }
+      .hero-inner { grid-template-columns: 1fr; text-align: center; padding: 2rem 0; }
+      .hero-visual { order: -1; }
+      .hero-frame { max-width: 340px; margin: 0 auto; }
+      .hero-img { height: 320px; }
+      .hero-stats { justify-content: center; }
+      .hero-btns { justify-content: center; }
+      .hero-badge-card { left: -8px; bottom: -8px; }
+      .hero-sticker { right: -6px; top: 12px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-feats { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .footer-bot { flex-direction: column; text-align: center; }
+      .cart-panel { width: 100%; right: -100%; }
+      .nav-wa-link .wa-txt { display: none; }
+    }
+    @media (max-width: 480px) {
+      h1.hero-title { font-size: 2.1rem; }
+      .hero-btns { flex-direction: column; }
+      .hero-btns .btn { width: 100%; justify-content: center; }
+      .frow { grid-template-columns: 1fr; }
+      .strip-inner { gap: 1.25rem; }
+      .wa-float { right: 1rem; bottom: 1.2rem; width: 52px; height: 52px; font-size: 1.5rem; }
+      .cart-float { left: 1rem; bottom: 1.2rem; padding: .7rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════ FLOATING ELEMENTS ═══ -->
+<a class="wa-float" href="https://wa.me/50761851163" target="_blank" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+<button class="cart-float" id="cartFloatBtn" aria-label="Ver carrito">
+  <i class="fas fa-bag-shopping"></i>
+  <span>Mi Pedido</span>
+  <span class="cnt" id="cartCountFloat">0</span>
+</button>
+<div class="toast" id="toast"></div>
+
+<!-- ═══════════════════════════════════════════ HEADER ═══════ -->
+<header id="header">
+  <nav>
+    <a class="logo" href="#inicio">
+      <div class="logo-icon"><i class="fas fa-bottle-droplet"></i></div>
+      <div>
+        <div class="logo-name">Perfumería Chiriquí</div>
+        <div class="logo-tag">Duty Free · Frontera de Panamá</div>
+      </div>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#beneficios">Beneficios</a></li>
+      <li><a href="#resenas">Reseñas</a></li>
+      <li><a href="#horarios">Horarios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a class="nav-wa-link" href="https://wa.me/50761851163" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="wa-txt">6185-1163</span>
+      </a>
+      <button class="btn btn-primary btn-sm" onclick="openOrder()">
+        <i class="fas fa-shopping-bag"></i> Hacer Pedido
+      </button>
+      <div class="ham" id="ham" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mob-menu" id="mobMenu">
+  <a href="#nosotros" onclick="closeMenu()">Nosotros</a>
+  <a href="#catalogo" onclick="closeMenu()">Catálogo</a>
+  <a href="#beneficios" onclick="closeMenu()">Beneficios</a>
+  <a href="#resenas" onclick="closeMenu()">Reseñas</a>
+  <a href="#horarios" onclick="closeMenu()">Horarios</a>
+  <a href="#contacto" onclick="closeMenu()">Contacto</a>
+  <a class="btn btn-wa" href="https://wa.me/50761851163" target="_blank">
+    <i class="fab fa-whatsapp"></i> WhatsApp: 6185-1163
+  </a>
+  <button class="btn btn-primary" onclick="openOrder(); closeMenu();">
+    <i class="fas fa-shopping-bag"></i> Hacer Pedido
+  </button>
+</div>
+
+<!-- ════════════════════════════════════════════ HERO ════════ -->
+<section id="inicio">
+  <div class="hero-bg"></div>
+  <div class="hero-ring"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-pill">
+          <i class="fas fa-star"></i>
+          Duty Free · Frontera de Panamá
+        </div>
+        <h1 class="hero-title">
+          Fragancias<br><em>Originales</em><br>& Árabes Premium
+        </h1>
+        <p class="hero-promo">
+          <i class="fas fa-tag" style="margin-right:.4rem;color:var(--g-mid)"></i>
+          Los mejores precios del mercado en perfumes originales y árabes.
+        </p>
+        <p class="hero-desc">
+          Tu destino exclusivo de perfumería en la Frontera de Panamá.<br>
+          Marcas internacionales y fragancias árabes auténticas al mejor precio.
+        </p>
+        <div class="hero-btns">
+          <a href="#catalogo" class="btn btn-primary">
+            <i class="fas fa-grid-2"></i> Ver Catálogo
+          </a>
+          <button class="btn btn-outline" onclick="openOrder()">
+            <i class="fas fa-shopping-bag"></i> Hacer Pedido
+          </button>
+          <a class="btn btn-wa" href="https://wa.me/50761851163" target="_blank">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">500+</div>
+            <div class="stat-lbl">Fragancias</div>
+          </div>
+          <div>
+            <div class="stat-num">100%</div>
+            <div class="stat-lbl">Originales</div>
+          </div>
+          <div>
+            <div class="stat-num">Duty<br style="line-height:.5rem"> Free</div>
+            <div class="stat-lbl">Precios</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <img class="hero-img"
+            src="https://images.unsplash.com/photo-1541643600914-78b084683702?w=840&h=1000&fit=crop&q=85"
+            alt="Perfumes premium Perfumería Chiriquí"
+            onerror="this.style.background='linear-gradient(135deg,#c9d6c9,#8fad8f)';this.removeAttribute('src')">
+          <div class="hero-sticker">✦ Duty Free</div>
+          <div class="hero-badge-card">
+            <div class="hbc-icon"><i class="fas fa-shield-halved"></i></div>
+            <div class="hbc-info">
+              <strong>100% Originales</strong>
+              <span>Garantía de autenticidad</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════ BENEFITS STRIP ═════ -->
+<div class="strip">
+  <div class="strip-inner">
+    <div class="strip-item"><i class="fas fa-certificate"></i> Perfumes 100% Originales</div>
+    <div class="strip-item"><i class="fas fa-tags"></i> Precios Duty Free</div>
+    <div class="strip-item"><i class="fas fa-mosque"></i> Fragancias Árabes Premium</div>
+    <div class="strip-item"><i class="fas fa-truck-fast"></i> Compras Minoristas</div>
+    <div class="strip-item"><i class="fab fa-whatsapp"></i> Pedidos por WhatsApp</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════ ABOUT ══════════ -->
+<section id="nosotros">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-accent"></div>
+        <img class="about-img"
+          src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=700&h=900&fit=crop&q=85"
+          alt="Interior Perfumería Chiriquí"
+          onerror="this.style.background='linear-gradient(135deg,#d4e6d4,#a5c7a5)';this.removeAttribute('src')">
+        <div class="about-chip">
+          <div class="ac-num">10+</div>
+          <div class="ac-lbl">Años de experiencia</div>
+        </div>
+      </div>
+
+      <div class="about-text reveal reveal-d1">
+        <div class="s-badge">Sobre Nosotros</div>
+        <h2 class="s-title">Tu Perfumería de <em>Confianza</em> en Panamá</h2>
+        <p>
+          Perfumería Chiriquí es una tienda especializada ubicada estratégicamente en la
+          <strong>Frontera de Panamá</strong>, en el corazón de la provincia de Chiriquí.
+          Somos tu destino ideal para adquirir fragancias de lujo al mejor precio.
+        </p>
+        <p>
+          Nos especializamos en perfumes <strong>100% originales</strong> de las marcas más
+          reconocidas del mundo, así como en exclusivas <strong>fragancias árabes premium</strong>
+          de casas como Lattafa, Afnan y Arabians, traídas directamente para nuestros clientes.
+        </p>
+        <p>
+          Operamos bajo régimen <strong>Duty Free</strong>, lo que nos permite ofrecerte precios
+          significativamente inferiores al mercado nacional, con la misma calidad y autenticidad
+          garantizada. Atendemos compras y ventas <strong>minoristas</strong> con trato personalizado.
+        </p>
+        <div class="about-feats">
+          <div class="af">
+            <div class="af-icon"><i class="fas fa-tags"></i></div>
+            <div class="af-info">
+              <strong>Duty Free</strong>
+              <span>Precios de frontera sin impuestos</span>
+            </div>
+          </div>
+          <div class="af">
+            <div class="af-icon"><i class="fas fa-certificate"></i></div>
+            <div class="af-info">
+              <strong>100% Originales</strong>
+              <span>Garantía total de autenticidad</span>
+            </div>
+          </div>
+          <div class="af">
+            <div class="af-icon"><i class="fas fa-mosque"></i></div>
+            <div class="af-info">
+              <strong>Árabes Premium</strong>
+              <span>Selección exclusiva de Oriente</span>
+            </div>
+          </div>
+          <div class="af">
+            <div class="af-icon"><i class="fas fa-headset"></i></div>
+            <div class="af-info">
+              <strong>Atención Personalizada</strong>
+              <span>Te asesoramos en tu elección</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ CATALOG ═══════════ -->
+<section id="catalogo">
+  <div class="container">
+    <div class="catalog-head reveal">
+      <div class="s-badge">Nuestro Catálogo</div>
+      <h2 class="s-title">Fragancias <em>Selectas</em></h2>
+      <p class="s-sub">
+        Descubre nuestra colección de perfumes originales y árabes premium.
+        Todos a precios Duty Free incomparables.
+      </p>
+    </div>
+
+    <div class="filters reveal reveal-d1">
+      <button class="fbtn on" data-filter="all">Todos</button>
+      <button class="fbtn" data-filter="premium">Premium</button>
+      <button class="fbtn" data-filter="occidental">Occidentales</button>
+      <button class="fbtn" data-filter="arabe">Árabes</button>
+    </div>
+
+    <div class="products" id="productsGrid"></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════ CART SIDEBAR ═══════════ -->
+<div class="ov" id="ov" onclick="closeCart()"></div>
+<div class="cart-panel" id="cartPanel">
+  <div class="cp-head">
+    <h3><i class="fas fa-bag-shopping" style="color:var(--g-mid);margin-right:.5rem"></i> Mi Pedido</h3>
+    <button class="cp-close" onclick="closeCart()"><i class="fas fa-xmark"></i></button>
+  </div>
+  <div class="cp-body" id="cartBody">
+    <div class="cart-empty-state" id="cartEmpty">
+      <i class="fas fa-bag-shopping"></i>
+      <p>Tu carrito está vacío.<br>¡Agrega fragancias al pedido!</p>
+    </div>
+  </div>
+  <div class="cp-foot">
+    <div class="cart-total-row">
+      <span class="ct-lbl">Total estimado:</span>
+      <span class="ct-amt" id="cartTotal">$0.00</span>
+    </div>
+    <div class="cp-btns">
+      <a class="btn btn-wa" id="waCartBtn" href="#" target="_blank">
+        <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+      </a>
+      <button class="btn btn-primary" onclick="closeCart(); openOrder();">
+        <i class="fas fa-clipboard-list"></i> Completar Pedido
+      </button>
+      <button class="btn btn-outline btn-sm" onclick="clearCart()">
+        <i class="fas fa-trash"></i> Vaciar carrito
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════ ORDER MODAL ═══════════ -->
+<div class="mod-ov" id="modOv" onclick="closeOrder(event)">
+  <div class="modal" onclick="event.stopPropagation()">
+    <div class="mod-head">
+      <h3>🛍️ Completar Pedido</h3>
+      <button class="cp-close" onclick="closeOrder()"><i class="fas fa-xmark"></i></button>
+    </div>
+    <div class="order-summary" id="modalSummary" style="display:none">
+      <h4><i class="fas fa-receipt" style="margin-right:.4rem;color:var(--g-mid)"></i> Resumen de productos</h4>
+      <div id="modalItems"></div>
+      <div class="os-total">
+        <span>Total</span>
+        <span id="modalTotal">$0.00</span>
+      </div>
+    </div>
+    <form class="form" id="orderForm" onsubmit="submitOrder(event)">
+      <div class="frow">
+        <div class="fg">
+          <label>Nombre *</label>
+          <input type="text" id="oName" placeholder="Tu nombre" required>
+        </div>
+        <div class="fg">
+          <label>Apellido *</label>
+          <input type="text" id="oLast" placeholder="Tu apellido" required>
+        </div>
+      </div>
+      <div class="fg">
+        <label>WhatsApp / Teléfono *</label>
+        <input type="tel" id="oPhone" placeholder="+507 6000-0000" required>
+      </div>
+      <div class="fg">
+        <label>¿Cómo retiras tu pedido?</label>
+        <select id="oMethod">
+          <option value="tienda">Retiro en tienda (Frontera de Panamá)</option>
+          <option value="envio">Consultar envío</option>
+        </select>
+      </div>
+      <div class="fg">
+        <label>Perfumes de interés</label>
+        <textarea id="oNotes" placeholder="Si buscas un perfume específico que no está en el catálogo, indícalo aquí..."></textarea>
+      </div>
+      <div class="success-msg" id="successMsg">
+        <i class="fas fa-circle-check" style="color:var(--g-mid);font-size:1.5rem;display:block;margin-bottom:.5rem"></i>
+        ¡Pedido enviado! Nos contactaremos contigo pronto por WhatsApp.
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+        <i class="fab fa-whatsapp"></i> Confirmar Pedido por WhatsApp
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════ BENEFITS ═══════════════ -->
+<section id="beneficios">
+  <div class="container">
+    <div class="ben-head reveal">
+      <div class="s-badge">Nuestras Ventajas</div>
+      <h2 class="s-title">¿Por Qué <em>Elegirnos</em>?</h2>
+      <p class="s-sub">
+        En Perfumería Chiriquí encontrarás todo lo que necesitas para disfrutar
+        de las mejores fragancias al mejor precio.
+      </p>
+    </div>
+    <div class="bens">
+      <div class="bcard reveal">
+        <div class="bcard-icon"><i class="fas fa-tag"></i></div>
+        <h3 class="bcard-title">Precios Duty Free</h3>
+        <p class="bcard-desc">Al estar ubicados en la frontera, operamos bajo régimen Duty Free, ofreciéndote precios muy por debajo del mercado nacional en todas nuestras fragancias.</p>
+      </div>
+      <div class="bcard reveal reveal-d1">
+        <div class="bcard-icon"><i class="fas fa-certificate"></i></div>
+        <h3 class="bcard-title">Perfumes 100% Originales</h3>
+        <p class="bcard-desc">Garantizamos la autenticidad de cada fragancia que vendemos. Solo trabajamos con productos originales de fuentes verificadas y confiables a nivel internacional.</p>
+      </div>
+      <div class="bcard reveal reveal-d2">
+        <div class="bcard-icon"><i class="fas fa-mosque"></i></div>
+        <h3 class="bcard-title">Árabes Premium</h3>
+        <p class="bcard-desc">Amplia selección de fragancias árabes auténticas de las mejores casas orientales: Lattafa, Afnan, Arabians y más. Calidad y exotismo en cada frasco.</p>
+      </div>
+      <div class="bcard reveal">
+        <div class="bcard-icon"><i class="fas fa-headset"></i></div>
+        <h3 class="bcard-title">Atención Personalizada</h3>
+        <p class="bcard-desc">Nuestro equipo te asesora para encontrar la fragancia ideal según tu gusto, ocasión y presupuesto. Servicio humano y cercano en cada compra.</p>
+      </div>
+      <div class="bcard reveal reveal-d1">
+        <div class="bcard-icon"><i class="fas fa-boxes-stacked"></i></div>
+        <h3 class="bcard-title">Compras Minoristas</h3>
+        <p class="bcard-desc">Vendemos desde una unidad. No necesitas hacer pedidos al por mayor. Ideal para clientes individuales que quieren el mejor precio sin restricciones.</p>
+      </div>
+      <div class="bcard reveal reveal-d2">
+        <div class="bcard-icon"><i class="fab fa-whatsapp"></i></div>
+        <h3 class="bcard-title">Pedidos por WhatsApp</h3>
+        <p class="bcard-desc">Realiza tu pedido cómodamente desde donde estés. Te atendemos por WhatsApp de forma ágil y te confirmamos disponibilidad y precios al instante.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════ REVIEWS ════════════════ -->
+<section id="resenas">
+  <div class="container">
+    <div class="rev-head reveal">
+      <div class="s-badge">Testimonios</div>
+      <h2 class="s-title">Lo Que Dicen <em>Nuestros Clientes</em></h2>
+      <p class="s-sub">
+        Miles de clientes satisfechos nos han elegido por nuestra calidad, precios y atención.
+      </p>
+    </div>
+    <div class="revs">
+      <div class="rcard reveal">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">Compré el Baccarat Rouge 540 y quedé impresionada con el precio. Mucho más barato que en cualquier tienda de la ciudad y completamente original. ¡Los recomiendo al 100%!</p>
+        <div class="reviewer">
+          <div class="rev-av">M</div>
+          <div>
+            <div class="rev-name">María González</div>
+            <div class="rev-loc">📍 David, Chiriquí</div>
+          </div>
+        </div>
+      </div>
+      <div class="rcard reveal reveal-d1">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">Pedí el Dior Sauvage por WhatsApp y fue rapidísimo. Me atendieron de maravilla, me explicaron todo sobre el perfume y el precio fue increíble. ¡Ya hice mi segundo pedido!</p>
+        <div class="reviewer">
+          <div class="rev-av">C</div>
+          <div>
+            <div class="rev-name">Carlos Rodríguez</div>
+            <div class="rev-loc">📍 Panamá Ciudad</div>
+          </div>
+        </div>
+      </div>
+      <div class="rcard reveal reveal-d2">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">Los perfumes árabes de Lattafa que compré aquí son una maravilla. El Khamrah tiene una duración increíble y me lo consiguieron a un precio que no creía posible. ¡Excelente tienda!</p>
+        <div class="reviewer">
+          <div class="rev-av">A</div>
+          <div>
+            <div class="rev-name">Ana Martínez</div>
+            <div class="rev-loc">📍 Costa Rica</div>
+          </div>
+        </div>
+      </div>
+      <div class="rcard reveal">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">La atención al cliente es excepcional. Me ayudaron a escoger el perfume perfecto para un regalo. El Creed Aventus llegó en su presentación original y sellado. ¡Feliz con mi compra!</p>
+        <div class="reviewer">
+          <div class="rev-av">R</div>
+          <div>
+            <div class="rev-name">Roberto Herrera</div>
+            <div class="rev-loc">📍 Boquete, Chiriquí</div>
+          </div>
+        </div>
+      </div>
+      <div class="rcard reveal reveal-d1">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">Llevo más de dos años comprando mis perfumes aquí. La variedad es impresionante, siempre tienen lo que busco y los precios duty free no tienen competencia. ¡Son los mejores!</p>
+        <div class="reviewer">
+          <div class="rev-av">L</div>
+          <div>
+            <div class="rev-name">Lucía Vargas</div>
+            <div class="rev-loc">📍 Volcán, Chiriquí</div>
+          </div>
+        </div>
+      </div>
+      <div class="rcard reveal reveal-d2">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">Compré el Afnan 9PM y el Versace Eros en un solo pedido. Me ahorraron mucho en comparación con lo que venden en centros comerciales. El servicio por WhatsApp es muy eficiente.</p>
+        <div class="reviewer">
+          <div class="rev-av">J</div>
+          <div>
+            <div class="rev-name">Jorge Castillo</div>
+            <div class="rev-loc">📍 Concepción, Chiriquí</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════ HOURS ═════════════════ -->
+<section id="horarios">
+  <div class="container">
+    <div class="hrs-head reveal">
+      <div class="s-badge">Horarios de Atención</div>
+      <h2 class="s-title">Estamos Aquí para <em>Servirte</em></h2>
+      <p class="s-sub">
+        Visítanos en la Frontera de Panamá o contáctanos en cualquier momento por WhatsApp.
+      </p>
+    </div>
+    <div class="hrs">
+      <div class="hcard reveal">
+        <div class="hcard-icon"><i class="fas fa-business-time"></i></div>
+        <div>
+          <div class="h-day">Lunes – Viernes</div>
+          <div class="h-time">9:00 AM – 9:00 PM</div>
+        </div>
+        <div class="h-badge">Abierto</div>
+      </div>
+      <div class="hcard reveal reveal-d1">
+        <div class="hcard-icon"><i class="fas fa-clock"></i></div>
+        <div>
+          <div class="h-day">Sábados</div>
+          <div class="h-time">9:00 AM – 10:00 PM</div>
+        </div>
+        <div class="h-badge">Abierto</div>
+      </div>
+      <div class="hcard reveal reveal-d2">
+        <div class="hcard-icon"><i class="fas fa-sun"></i></div>
+        <div>
+          <div class="h-day">Domingos</div>
+          <div class="h-time">9:00 AM – 8:00 PM</div>
+        </div>
+        <div class="h-badge">Abierto</div>
+      </div>
+    </div>
+    <div style="margin-top:2rem;text-align:center" class="reveal">
+      <p style="color:var(--gray);font-size:.95rem;margin-bottom:1rem">
+        <i class="fab fa-whatsapp" style="color:var(--wa)"></i>
+        También atendemos pedidos por WhatsApp fuera de horario.
+      </p>
+      <a href="https://wa.me/50761851163" target="_blank" class="btn btn-wa">
+        <i class="fab fa-whatsapp"></i> Contactar Ahora: 6185-1163
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════ CONTACT ════════════════ -->
+<section id="contacto">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="s-badge reveal">Contáctanos</div>
+        <h2 class="s-title reveal reveal-d1">Hablemos de <em>Fragancias</em></h2>
+        <p class="s-sub reveal reveal-d2" style="margin-bottom:0">
+          Estamos disponibles para atender tus consultas, pedidos especiales
+          y asesorarte en la mejor fragancia para cada ocasión.
+        </p>
+        <div class="cnt-items">
+          <div class="citem reveal">
+            <div class="citem-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <div class="citem-lbl">WhatsApp</div>
+              <div class="citem-val">+507 6185-1163</div>
+            </div>
+          </div>
+          <div class="citem reveal reveal-d1">
+            <div class="citem-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <div class="citem-lbl">Teléfono</div>
+              <div class="citem-val">6185-1163</div>
+            </div>
+          </div>
+          <div class="citem reveal reveal-d2">
+            <div class="citem-icon"><i class="fas fa-location-dot"></i></div>
+            <div>
+              <div class="citem-lbl">Ubicación</div>
+              <div class="citem-val">Frontera de Panamá, Chiriquí</div>
+            </div>
+          </div>
+          <div class="citem reveal">
+            <div class="citem-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <div class="citem-lbl">Horario General</div>
+              <div class="citem-val">Todos los días 9:00 AM – 10:00 PM</div>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem" class="reveal">
+          <a href="https://wa.me/50761851163" target="_blank" class="btn btn-wa">
+            <i class="fab fa-whatsapp"></i> Escribir al WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="cnt-form reveal reveal-d2">
+        <h3>Envíanos un Mensaje</h3>
+        <form class="form" id="contactForm" onsubmit="submitContact(event)">
+          <div class="frow">
+            <div class="fg">
+              <label>Nombre *</label>
+              <input type="text" id="cName" placeholder="Tu nombre" required>
+            </div>
+            <div class="fg">
+              <label>Teléfono</label>
+              <input type="tel" id="cPhone" placeholder="+507 6000-0000">
+            </div>
+          </div>
+          <div class="fg">
+            <label>Correo electrónico</label>
+            <input type="email" id="cEmail" placeholder="correo@ejemplo.com">
+          </div>
+          <div class="fg">
+            <label>¿Qué perfume buscas?</label>
+            <select id="cSubject">
+              <option value="">Selecciona una opción</option>
+              <option>Perfume occidental original</option>
+              <option>Fragancia árabe premium</option>
+              <option>Consulta de precio Duty Free</option>
+              <option>Pedido especial</option>
+              <option>Información general</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label>Mensaje *</label>
+            <textarea id="cMsg" placeholder="Cuéntanos qué fragancia buscas o cómo podemos ayudarte..." required></textarea>
+          </div>
+          <div class="success-msg" id="contactSuccess">
+            <i class="fas fa-circle-check" style="color:var(--g-mid);font-size:1.5rem;display:block;margin-bottom:.5rem"></i>
+            ¡Mensaje recibido! Te contactaremos muy pronto. También puedes escribirnos directamente por WhatsApp.
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+            <i class="fas fa-paper-plane"></i> Enviar Mensaje
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════ FOOTER ════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:.7rem;margin-bottom:.4rem">
+          <div class="logo-icon" style="width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.1);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:1.1rem">
+            <i class="fas fa-bottle-droplet"></i>
+          </div>
+          <div>
+            <div class="f-logo-name">Perfumería Chiriquí</div>
+            <div class="f-logo-tag">Duty Free · Frontera de Panamá</div>
+          </div>
+        </div>
+        <p class="f-desc">
+          Especialistas en perfumes originales y fragancias árabes premium.
+          Tu destino exclusivo de perfumería en la Frontera de Panamá con los
+          mejores precios Duty Free del mercado.
+        </p>
+        <div class="f-socials">
+          <a class="soc" href="https://wa.me/50761851163" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a class="soc" href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a class="soc" href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a class="soc" href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="f-col">
+        <h4>Navegación</h4>
+        <div class="f-links">
+          <a href="#inicio">Inicio</a>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#catalogo">Catálogo</a>
+          <a href="#beneficios">Beneficios</a>
+          <a href="#resenas">Reseñas</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+
+      <div class="f-col">
+        <h4>Categorías</h4>
+        <div class="f-links">
+          <a href="#catalogo">Perfumes Premium</a>
+          <a href="#catalogo">Fragancias Árabes</a>
+          <a href="#catalogo">Colección Clásicos</a>
+          <a href="#catalogo">Nuevos Ingresos</a>
+          <a href="#catalogo">Más Vendidos</a>
+        </div>
+      </div>
+
+      <div class="f-col">
+        <h4>Contacto</h4>
+        <div class="f-links">
+          <a href="https://wa.me/50761851163" target="_blank">
+            <i class="fab fa-whatsapp" style="color:var(--wa);margin-right:.35rem"></i> 6185-1163
+          </a>
+          <a href="#horarios">Lun–Vie: 9AM–9PM</a>
+          <a href="#horarios">Sáb: 9AM–10PM</a>
+          <a href="#horarios">Dom: 9AM–8PM</a>
+          <a href="#contacto">Frontera de Panamá</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bot">
+      <span>© 2025 Perfumería Chiriquí. Todos los derechos reservados.</span>
+      <span>Perfumes Originales · Árabes Premium · Duty Free · Panamá</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════ JAVASCRIPT ════════════ -->
+<script>
+  /* ── PRODUCT DATA ─────────────────────────────────────────── */
+  const PRODUCTS = [
+    { id:1, name:'Baccarat Rouge 540', brand:'Maison Francis Kurkdjian', price:85, cat:'premium', gender:'Unisex', badge:'Top Seller', tags:['Original','Premium','Unisex'],
+      img:'https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&h=400&fit=crop&q=80' },
+    { id:2, name:'Dior Sauvage', brand:'Christian Dior', price:65, cat:'occidental', gender:'Hombre', badge:'Bestseller', tags:['Original','Hombre'],
+      img:'https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?w=400&h=400&fit=crop&q=80' },
+    { id:3, name:'Bleu de Chanel', brand:'Chanel', price:70, cat:'occidental', gender:'Hombre', badge:'Clásico', tags:['Original','Hombre'],
+      img:'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=400&h=400&fit=crop&q=80' },
+    { id:4, name:'Creed Aventus', brand:'Creed', price:95, cat:'premium', gender:'Hombre', badge:'Premium', tags:['Original','Premium','Hombre'],
+      img:'https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=400&h=400&fit=crop&q=80' },
+    { id:5, name:'Lattafa Asad', brand:'Lattafa', price:35, cat:'arabe', gender:'Unisex', badge:'Árabe', tags:['Árabe','Unisex','Oriental'],
+      img:'https://images.unsplash.com/photo-1575651960817-05f3e08ea4c6?w=400&h=400&fit=crop&q=80' },
+    { id:6, name:'Khamrah Lattafa', brand:'Lattafa', price:38, cat:'arabe', gender:'Unisex', badge:'Árabe', tags:['Árabe','Unisex','Gourmand'],
+      img:'https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?w=400&h=400&fit=crop&q=80' },
+    { id:7, name:'Club de Nuit Intense', brand:'Armaf', price:45, cat:'occidental', gender:'Hombre', badge:'Popular', tags:['Original','Hombre'],
+      img:'https://images.unsplash.com/photo-1583209814683-c4ec9a37d72f?w=400&h=400&fit=crop&q=80' },
+    { id:8, name:'Afnan 9PM', brand:'Afnan', price:32, cat:'arabe', gender:'Hombre', badge:'Árabe', tags:['Árabe','Hombre','Nocturno'],
+      img:'https://images.unsplash.com/photo-1600612253971-2a41778e07b7?w=400&h=400&fit=crop&q=80' },
+    { id:9, name:'Yara Lattafa', brand:'Lattafa', price:30, cat:'arabe', gender:'Mujer', badge:'Árabe', tags:['Árabe','Mujer','Floral'],
+      img:'https://images.unsplash.com/photo-1598300056393-4aac492f4344?w=400&h=400&fit=crop&q=80' },
+    { id:10, name:'Arabians Tonka', brand:'Arabians', price:42, cat:'arabe', gender:'Unisex', badge:'Árabe', tags:['Árabe','Unisex','Tonka'],
+      img:'https://images.unsplash.com/photo-1619994403073-2cec844b8e63?w=400&h=400&fit=crop&q=80' },
+    { id:11, name:'Versace Eros', brand:'Versace', price:60, cat:'occidental', gender:'Hombre', badge:'Icónico', tags:['Original','Hombre'],
+      img:'https://images.unsplash.com/photo-1590156206657-acd3d6e3b4b3?w=400&h=400&fit=crop&q=80' },
+    { id:12, name:'Le Male', brand:'Jean Paul Gaultier', price:55, cat:'occidental', gender:'Hombre', badge:'Clásico', tags:['Original','Hombre'],
+      img:'https://images.unsplash.com/photo-1548591043-1b15da1c4d47?w=400&h=400&fit=crop&q=80' },
+  ];
+
+  /* ── CART STATE ────────────────────────────────────────────── */
+  let cart = JSON.parse(localStorage.getItem('chiriqui-cart') || '[]');
+
+  function saveCart() { localStorage.setItem('chiriqui-cart', JSON.stringify(cart)); }
+
+  function getCartItem(id) { return cart.find(i => i.id === id); }
+
+  function addToCart(id) {
+    const product = PRODUCTS.find(p => p.id === id);
+    if (!product) return;
+    const existing = getCartItem(id);
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      cart.push({ ...product, qty: 1 });
+    }
+    saveCart();
+    renderCart();
+    updateCartCount();
+    showToast(`${product.name} agregado al pedido ✓`);
+    const btn = document.getElementById(`add-${id}`);
+    if (btn) {
+      btn.classList.add('added');
+      btn.innerHTML = '<i class="fas fa-check"></i>';
+      setTimeout(() => { btn.classList.remove('added'); btn.innerHTML = '<i class="fas fa-plus"></i>'; }, 1800);
+    }
+  }
+
+  function changeQty(id, delta) {
+    const item = getCartItem(id);
+    if (!item) return;
+    item.qty += delta;
+    if (item.qty <= 0) {
+      cart = cart.filter(i => i.id !== id);
+    }
+    saveCart(); renderCart(); updateCartCount();
+  }
+
+  function removeFromCart(id) {
+    cart = cart.filter(i => i.id !== id);
+    saveCart(); renderCart(); updateCartCount();
+  }
+
+  function clearCart() {
+    if (!cart.length) return;
+    cart = [];
+    saveCart(); renderCart(); updateCartCount();
+    showToast('Carrito vaciado');
+  }
+
+  function cartTotal() { return cart.reduce((s, i) => s + i.price * i.qty, 0); }
+
+  function updateCartCount() {
+    const total = cart.reduce((s, i) => s + i.qty, 0);
+    document.getElementById('cartCountFloat').textContent = total;
+  }
+
+  function renderCart() {
+    const body = document.getElementById('cartBody');
+    const empty = document.getElementById('cartEmpty');
+    if (!cart.length) {
+      empty.style.display = 'block';
+      body.querySelectorAll('.ci').forEach(el => el.remove());
+      document.getElementById('cartTotal').textContent = '$0.00';
+      document.getElementById('waCartBtn').href = '#';
+      return;
+    }
+    empty.style.display = 'none';
+    body.querySelectorAll('.ci').forEach(el => el.remove());
+    cart.forEach(item => {
+      const el = document.createElement('div');
+      el.className = 'ci';
+      el.innerHTML = `
+        <img class="ci-img" src="${item.img}" alt="${item.name}" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2262%22 height=%2262%22%3E%3Crect fill=%22%23e0e0e0%22 width=%2262%22 height=%2262%22/%3E%3C/svg%3E'">
+        <div class="ci-info">
+          <div class="ci-name">${item.name}</div>
+          <div class="ci-brand">${item.brand}</div>
+          <div class="ci-price">$${(item.price * item.qty).toFixed(2)}</div>
+          <div class="ci-controls">
+            <button class="qb" onclick="changeQty(${item.id},-1)"><i class="fas fa-minus"></i></button>
+            <span class="qn">${item.qty}</span>
+            <button class="qb" onclick="changeQty(${item.id},1)"><i class="fas fa-plus"></i></button>
+            <button class="ci-del" onclick="removeFromCart(${item.id})"><i class="fas fa-trash"></i></button>
+          </div>
+        </div>`;
+      body.insertBefore(el, body.firstChild);
+    });
+    document.getElementById('cartTotal').textContent = '$' + cartTotal().toFixed(2);
+    document.getElementById('waCartBtn').href = buildWaLink();
+  }
+
+  function buildWaLink() {
+    if (!cart.length) return 'https://wa.me/50761851163';
+    let msg = '¡Hola! Quiero hacer un pedido en *Perfumería Chiriquí* 🛍️\n\n*Mi Pedido:*\n';
+    cart.forEach(i => { msg += `• ${i.name} x${i.qty} = $${(i.price*i.qty).toFixed(2)}\n`; });
+    msg += `\n💰 *Total estimado: $${cartTotal().toFixed(2)}*\n\n¿Confirman disponibilidad? ¡Gracias!`;
+    return `https://wa.me/50761851163?text=${encodeURIComponent(msg)}`;
+  }
+
+  /* ── PRODUCTS GRID ─────────────────────────────────────────── */
+  function renderProducts(filter = 'all') {
+    const grid = document.getElementById('productsGrid');
+    grid.innerHTML = '';
+    const list = filter === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.cat === filter);
+    list.forEach((p, i) => {
+      const isArab = p.cat === 'arabe';
+      const card = document.createElement('div');
+      card.className = 'pcard reveal';
+      card.style.transitionDelay = `${(i % 4) * 0.08}s`;
+      card.innerHTML = `
+        <div class="pbadge ${isArab ? 'arab' : ''}">${p.badge}</div>
+        <div class="pimg">
+          <img src="${p.img}" alt="${p.name}" loading="lazy" onerror="this.parentElement.style.background='linear-gradient(135deg,#c8d8c8,#9fbc9f)'">
+          <div class="pimg-ov">
+            <button class="btn btn-white btn-sm" onclick="addToCart(${p.id})">
+              <i class="fas fa-shopping-bag"></i> Agregar
+            </button>
+          </div>
+        </div>
+        <div class="pinfo">
+          <div class="p-brand">${p.brand}</div>
+          <div class="p-name">${p.name}</div>
+          <div class="p-tags">${p.tags.map(t=>`<span class="ptag">${t}</span>`).join('')}</div>
+          <div class="p-foot">
+            <div class="p-price"><sup>$</sup>${p.price}</div>
+            <button class="add-btn" id="add-${p.id}" onclick="addToCart(${p.id})" aria-label="Agregar al pedido">
+              <i class="fas fa-plus"></i>
+            </button>
+          </div>
+        </div>`;
+      grid.appendChild(card);
+    });
+    initReveal();
+  }
+
+  /* ── FILTERS ───────────────────────────────────────────────── */
+  document.querySelectorAll('.fbtn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.fbtn').forEach(b => b.classList.remove('on'));
+      btn.classList.add('on');
+      renderProducts(btn.dataset.filter);
+    });
+  });
+
+  /* ── CART UI ───────────────────────────────────────────────── */
+  function openCart() {
+    document.getElementById('cartPanel').classList.add('open');
+    document.getElementById('ov').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeCart() {
+    document.getElementById('cartPanel').classList.remove('open');
+    document.getElementById('ov').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('cartFloatBtn').addEventListener('click', openCart);
+
+  /* ── ORDER MODAL ───────────────────────────────────────────── */
+  function openOrder() {
+    updateModalSummary();
+    document.getElementById('modOv').classList.add('open');
+    document.body.style.overflow = 'hidden';
+    closeCart();
+  }
+  function closeOrder(e) {
+    if (!e || e.target === document.getElementById('modOv')) {
+      document.getElementById('modOv').classList.remove('open');
+      document.body.style.overflow = '';
+    }
+  }
+  function updateModalSummary() {
+    const sum = document.getElementById('modalSummary');
+    const items = document.getElementById('modalItems');
+    const tot = document.getElementById('modalTotal');
+    if (!cart.length) { sum.style.display = 'none'; return; }
+    sum.style.display = 'block';
+    items.innerHTML = cart.map(i =>
+      `<div class="os-item"><span>${i.name} x${i.qty}</span><span>$${(i.price*i.qty).toFixed(2)}</span></div>`
+    ).join('');
+    tot.textContent = '$' + cartTotal().toFixed(2);
+  }
+
+  function submitOrder(e) {
+    e.preventDefault();
+    const name = document.getElementById('oName').value;
+    const phone = document.getElementById('oPhone').value;
+    const method = document.getElementById('oMethod').value;
+    const notes = document.getElementById('oNotes').value;
+
+    let msg = `¡Hola! Soy *${name}* y quiero hacer un pedido en *Perfumería Chiriquí* 🛍️\n`;
+    msg += `📱 Teléfono: ${phone}\n📦 Método: ${method === 'tienda' ? 'Retiro en tienda' : 'Consultar envío'}\n\n`;
+    if (cart.length) {
+      msg += '*Productos del carrito:*\n';
+      cart.forEach(i => { msg += `• ${i.name} (${i.brand}) x${i.qty} = $${(i.price*i.qty).toFixed(2)}\n`; });
+      msg += `\n💰 *Total: $${cartTotal().toFixed(2)}*\n`;
+    }
+    if (notes) msg += `\n📝 *Notas:* ${notes}`;
+    msg += '\n\n¡Gracias!';
+
+    document.getElementById('successMsg').classList.add('show');
+    document.getElementById('orderForm').style.display = 'none';
+    setTimeout(() => {
+      window.open(`https://wa.me/50761851163?text=${encodeURIComponent(msg)}`, '_blank');
+    }, 600);
+  }
+
+  function submitContact(e) {
+    e.preventDefault();
+    const name = document.getElementById('cName').value;
+    const phone = document.getElementById('cPhone').value;
+    const msg = document.getElementById('cMsg').value;
+    const subject = document.getElementById('cSubject').value;
+    let waMsg = `¡Hola! Soy *${name}* y me contacto desde la página web.\n`;
+    if (subject) waMsg += `📌 Consulta: ${subject}\n`;
+    if (phone) waMsg += `📱 Teléfono: ${phone}\n`;
+    waMsg += `\n💬 ${msg}`;
+    document.getElementById('contactSuccess').classList.add('show');
+    e.target.querySelectorAll('input, textarea, select, button').forEach(el => el.disabled = true);
+    setTimeout(() => {
+      window.open(`https://wa.me/50761851163?text=${encodeURIComponent(waMsg)}`, '_blank');
+    }, 800);
+  }
+
+  /* ── HEADER SCROLL ─────────────────────────────────────────── */
+  window.addEventListener('scroll', () => {
+    document.getElementById('header').classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  /* ── MOBILE MENU ───────────────────────────────────────────── */
+  function toggleMenu() {
+    document.getElementById('ham').classList.toggle('open');
+    document.getElementById('mobMenu').classList.toggle('open');
+  }
+  function closeMenu() {
+    document.getElementById('ham').classList.remove('open');
+    document.getElementById('mobMenu').classList.remove('open');
+  }
+
+  /* ── SCROLL REVEAL ─────────────────────────────────────────── */
+  function initReveal() {
+    const els = document.querySelectorAll('.reveal:not(.vis)');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); obs.unobserve(e.target); } });
+    }, { threshold: 0.1 });
+    els.forEach(el => obs.observe(el));
+  }
+
+  /* ── TOAST ─────────────────────────────────────────────────── */
+  let toastTimer;
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  /* ── INIT ──────────────────────────────────────────────────── */
+  renderProducts();
+  renderCart();
+  updateCartCount();
+  initReveal();
+  document.addEventListener('DOMContentLoaded', initReveal);
+  window.addEventListener('scroll', () => {
+    if (window.innerWidth > 480) initReveal();
+  });
+</script>
+</body>
+</html>
